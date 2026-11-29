@@ -1,0 +1,8 @@
+Trackit is a fully offline, private tracker. No account, no ads, no internet permission.
+
+• Study: exams/projects, subjects, nested topics with checklists, stopwatch timer and session history
+• Plan: weekly timetable
+• Log: workouts, food, expenses and hobbies
+• Stats: weekly time charts and totals
+
+All data stays on your device.
